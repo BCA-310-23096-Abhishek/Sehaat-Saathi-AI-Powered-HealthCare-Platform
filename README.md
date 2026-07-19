@@ -1,16 +1,15 @@
 ## [Sehaat Saathi](https://mna-diagnostics-center.onrender.com)
 <img width="1024" height="1024" alt="Gemini_Generated_Image_ixbqy9ixbqy9ixbq" src="https://github.com/user-attachments/assets/2ef060d5-2013-43b2-845c-4b8060fb1b5c" />
 
-                 
-#### (Digital Diagnostics Lab)      Sehaat Saathi
+                  
   
----   
+--- 
  
-**Website**: [Sehaat Saathi](https://mna-diagnostics-center.onrender.com)
-
+# **Website**: [Sehaat Saathi](https://sehaat-saathi.vercel.app/)
+# Chatbot : [Sehaat Saathi](https://sehaat-saathi-your-ai-doctor-chatbot.streamlit.app/)..
 ---
  
-### Overview 
+### Overview
  
 The **Sehaat Saathi** website is a comprehensive platform designed to enhance patient experiences through easy appointment scheduling, access to diagnostic services, and detailed health information. Patients can browse services, view doctors’ profiles, and book appointments, all in a responsive and interactive web interface. This repository contains both the frontend and backend codebase.
 
@@ -24,7 +23,7 @@ The **Sehaat Saathi** website is a comprehensive platform designed to enhance pa
 - **Online Payment**: Pay securely via Stripe for all services.
 - **Patient Reviews**: View feedback from other patients on doctor profiles.
 - **Health Packages**: Explore and purchase health packages based on diagnostic needs.
-- **Educational Resources**: Access educational videos and health articles.
+- **Educational Resources**: Access educational videos and health articles
 - **Responsive Design**: Fully optimized for mobile with a floating dashboard drawer.
 
 ### Frontend Features
@@ -75,6 +74,3 @@ The **Sehaat Saathi** website is a comprehensive platform designed to enhance pa
 
 This project is licensed under the MIT License.
 
-## Author
-
-- **Mohammad Nurul Azam** - [GitHub Profile](https://github.com/nurulazam-dev)
